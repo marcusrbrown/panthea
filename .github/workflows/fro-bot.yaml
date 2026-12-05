@@ -482,6 +482,7 @@ jobs:
           auth-json: ${{ secrets.OPENCODE_AUTH_JSON }}
           model: ${{ vars.FRO_BOT_MODEL }}
           opencode-config: ${{ secrets.OPENCODE_CONFIG }}
+          systematic-config: ${{ vars.FRO_BOT_SYSTEMATIC_CONFIG }}
           prompt: ${{ env.TASK_PROMPT }}
           # The schedule needs branch-pr so autohealing fixes can push PR
           # branches; working-dir (what auto resolves to) forbids delivering code.
